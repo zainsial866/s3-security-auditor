@@ -1,5 +1,12 @@
 # 🔒 S3 Security Auditor
 
+[![Language](https://img.shields.io/badge/Language-Python-3776ab?style=flat&logo=python)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/Platform-AWS-FF9900?style=flat&logo=amazon-aws)](https://aws.amazon.com/)
+[![SDK](https://img.shields.io/badge/SDK-boto3-ff9999?style=flat)](https://boto3.amazonaws.com/)
+[![Topic](https://img.shields.io/badge/Topic-Cloud%20Security-0066cc?style=flat)](https://github.com/topics/cloud-security)
+[![Compliance](https://img.shields.io/badge/Compliance-S3%20Audit-green?style=flat)](https://docs.aws.amazon.com/AmazonS3/)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=flat)](LICENSE)
+
 A lightweight, security-focused Python tool for auditing AWS S3 buckets against cloud security best practices. Built for Cloud Security Engineers to quickly identify misconfigurations and compliance gaps.
 
 ```
